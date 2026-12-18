@@ -1,0 +1,6 @@
+<!-- Cubiertos del menú principal. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:fillColor="#FF000000"
+        android:pathData="M4,3h2v6h1V3h2v6h1V3h2v6c0,2 -1.2,3.2 -3,3.8V21H7v-8.2C5.2,12.2 4,11 4,9zM18,3h2v18h-2v-7h-3V9c0,-3 1,-5 3,-6z" />
+</vector>
